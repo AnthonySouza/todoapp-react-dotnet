@@ -1,0 +1,35 @@
+services:
+
+  frontend:
+    build: ./frontend
+    container_name: todo-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+
+  backend:
+    build: ./backend
+    container_name: todo-backend
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+
+
+  postgres:
+    image: postgres:16
+    container_name: todo-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: todoapp
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+
+volumes:
+  postgres_data:
