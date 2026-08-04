@@ -2,6 +2,9 @@ import { useEffect, useState } from "react";
 import { getTodos, createTodo, deleteTodo } from "./services/api";
 import "./App.css";
 
+import { Header } from "../components/Header";
+import { Sidebar } from "../components/Sidebar";
+
 import {
   Button,
   Container,
@@ -52,15 +55,11 @@ function App() {
   }
 
   return (
-    <Container>
-      <Typography variant="h4" gutterBottom>
-        Lista de Tarefas
-      </Typography>
+    <>
+      <Sidebar />
 
-      <Button variant="contained" color="primary" onClick={adicionar}>
-        Adicionar Tarefa
-      </Button>
-    </Container>
+      <Container maxWidth="sm" sx={{ mt: 4 }}></Container>
+    </>
   );
 }
 
