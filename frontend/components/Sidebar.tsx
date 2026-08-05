@@ -22,6 +22,8 @@ import BarChartIcon from "@mui/icons-material/BarChart";
 import AddIcon from "@mui/icons-material/Add";
 import QuestionMarkIcon from "@mui/icons-material/QuestionMark";
 
+import { SidebarItem } from "./SidebarItem";
+
 const DRAWER_WIDTH = 260;
 
 export function Sidebar() {
@@ -42,83 +44,27 @@ export function Sidebar() {
       }}
     >
       <List>
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <AccountCircleIcon />
-            </ListItemIcon>
-            <ListItemText primary="Usuário" />
-          </ListItemButton>
-        </ListItem>
+
+        <SidebarItem icon={AccountCircleIcon} text="Usuário" />
+
       </List>
 
       <Divider sx={{ borderColor: "transparent" }} />
 
       <List>
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <ControlPointIcon />
-            </ListItemIcon>
-            <ListItemText primary="Adicionar tarefa" />
-          </ListItemButton>
-        </ListItem>
+
+        <SidebarItem icon={ControlPointIcon} text="Adicionar tarefa" />
+
       </List>
 
       <List sx={{ flexGrow: 1, overflowY: "auto" }}>
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <SearchIcon />
-            </ListItemIcon>
-            <ListItemText primary="Buscar" />
-          </ListItemButton>
-        </ListItem>
 
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <InboxIcon />
-            </ListItemIcon>
-            <ListItemText primary="Entrada" />
-          </ListItemButton>
-        </ListItem>
-
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <TodayIcon />
-            </ListItemIcon>
-            <ListItemText primary="Hoje" />
-          </ListItemButton>
-        </ListItem>
-
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <EventAvailableIcon />
-            </ListItemIcon>
-            <ListItemText primary="Em breve" />
-          </ListItemButton>
-        </ListItem>
-
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <FilterListAltIcon />
-            </ListItemIcon>
-            <ListItemText primary="Filtros e Etiquetas" />
-          </ListItemButton>
-        </ListItem>
-
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <BarChartIcon />
-            </ListItemIcon>
-            <ListItemText primary="Relatórios" />
-          </ListItemButton>
-        </ListItem>
+        <SidebarItem icon={SearchIcon} text="Buscar" />
+        <SidebarItem icon={InboxIcon} text="Entrada" />
+        <SidebarItem icon={TodayIcon} text="Hoje" />
+        <SidebarItem icon={EventAvailableIcon} text="Em breve" />
+        <SidebarItem icon={FilterListAltIcon} text="Filtros e Etiquetas" />
+        <SidebarItem icon={BarChartIcon} text="Relatórios" />
 
         <Divider sx={{ borderColor: "#334155", my: 1 }} />
 
@@ -130,25 +76,13 @@ export function Sidebar() {
       </List>
 
       <List sx={{ position: "absolute", bottom: 0, width: "100%" }}>
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <AddIcon />
-            </ListItemIcon>
-            <ListItemText primary="Adicionar uma equipe" />
-          </ListItemButton>
-        </ListItem>
+
+        <SidebarItem icon={AddIcon} text="Adicionar uma equipe" />
 
         <Divider sx={{ borderColor: "#334155", my: 1 }} />
 
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemIcon>
-              <QuestionMarkIcon />
-            </ListItemIcon>
-            <ListItemText primary="Ajuda e recursos" />
-          </ListItemButton>
-        </ListItem>
+        <SidebarItem icon={QuestionMarkIcon} text="Ajuda e recursos" />
+
       </List>
     </Drawer>
   );
