@@ -1,17 +1,11 @@
-import {
-    ListItemIcon
-} from "@mui/material";
+import { ListItemIcon } from "@mui/material";
 
-import { SvgIconComponent } from "@mui/icons-material"
+import { SvgIconComponent } from "@mui/icons-material";
 
 type Props = {
-    Icon: SvgIconComponent;
-}
+  Icon?: SvgIconComponent;
+};
 
 export function SidebarButtonIcon({ Icon }: Props) {
-    return (
-        <ListItemIcon>
-            <Icon />
-        </ListItemIcon>
-    );
+  return <ListItemIcon>{Icon && <Icon />}</ListItemIcon>;
 }

@@ -1,15 +1,4 @@
-import {
-  Box,
-  Divider,
-  Drawer,
-  List,
-  ListItem,
-  ListItemButton,
-  ListItemIcon,
-  ListItemText,
-  Toolbar,
-  Typography,
-} from "@mui/material";
+import { Box, Divider, Drawer, List, Typography } from "@mui/material";
 
 import AccountCircleIcon from "@mui/icons-material/AccountCircle";
 import SearchIcon from "@mui/icons-material/Search";
@@ -44,45 +33,50 @@ export function Sidebar() {
       }}
     >
       <List>
-
-        <SidebarItem icon={AccountCircleIcon} text="Usuário" />
-
+        <SidebarItem icon={AccountCircleIcon} text="Usuário" hasIcon={true} />
       </List>
 
       <Divider sx={{ borderColor: "transparent" }} />
 
       <List>
-
-        <SidebarItem icon={ControlPointIcon} text="Adicionar tarefa" />
-
+        <SidebarItem
+          icon={ControlPointIcon}
+          text="Adicionar tarefa"
+          hasIcon={true}
+        />
       </List>
 
       <List sx={{ flexGrow: 1, overflowY: "auto" }}>
-
-        <SidebarItem icon={SearchIcon} text="Buscar" />
-        <SidebarItem icon={InboxIcon} text="Entrada" />
-        <SidebarItem icon={TodayIcon} text="Hoje" />
-        <SidebarItem icon={EventAvailableIcon} text="Em breve" />
-        <SidebarItem icon={FilterListAltIcon} text="Filtros e Etiquetas" />
-        <SidebarItem icon={BarChartIcon} text="Relatórios" />
+        <SidebarItem icon={SearchIcon} text="Buscar" hasIcon={true} />
+        <SidebarItem icon={InboxIcon} text="Entrada" hasIcon={true} />
+        <SidebarItem icon={TodayIcon} text="Hoje" hasIcon={true} />
+        <SidebarItem icon={EventAvailableIcon} text="Em breve" hasIcon={true} />
+        <SidebarItem
+          icon={FilterListAltIcon}
+          text="Filtros e Etiquetas"
+          hasIcon={true}
+        />
+        <SidebarItem icon={BarChartIcon} text="Relatórios" hasIcon={true} />
 
         <Divider sx={{ borderColor: "#334155", my: 1 }} />
 
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemText primary="Meus Projetos" />
-          </ListItemButton>
-        </ListItem>
+        <SidebarItem icon={BarChartIcon} hasIcon={false} text="Meus Projetos" />
       </List>
 
       <List sx={{ position: "absolute", bottom: 0, width: "100%" }}>
-
-        <SidebarItem icon={AddIcon} text="Adicionar uma equipe" />
+        <SidebarItem
+          icon={AddIcon}
+          text="Adicionar uma equipe"
+          hasIcon={true}
+        />
 
         <Divider sx={{ borderColor: "#334155", my: 1 }} />
 
-        <SidebarItem icon={QuestionMarkIcon} text="Ajuda e recursos" />
-
+        <SidebarItem
+          icon={QuestionMarkIcon}
+          text="Ajuda e recursos"
+          hasIcon={true}
+        />
       </List>
     </Drawer>
   );
