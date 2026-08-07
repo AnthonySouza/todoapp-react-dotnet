@@ -1,6 +1,6 @@
-import { ListItem, ListItemButton } from '@mui/material';
-import { SvgIconComponent } from '@mui/icons-material';
-import { SidebarButton } from './SidebarButton';
+import { ListItem, ListItemButton } from "@mui/material";
+import { SvgIconComponent } from "@mui/icons-material";
+import { SidebarButton } from "./SidebarButton";
 
 type Props = {
     icon?: SvgIconComponent;

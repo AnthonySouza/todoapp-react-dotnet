@@ -61,9 +61,11 @@ export function Sidebar() {
       <Divider sx={{ borderColor: "transparent" }} />
 
       <List>
-
-        <SidebarItem icon={ControlPointIcon} text="Adicionar tarefa" />
-
+        <SidebarItem
+          icon={ControlPointIcon}
+          text="Adicionar tarefa"
+          // hasIcon={true}
+        />
       </List>
 
       <List sx={{ flexGrow: 1, overflowY: "auto" }}>
@@ -82,13 +84,19 @@ export function Sidebar() {
       </List>
 
       <List sx={{ position: "absolute", bottom: 0, width: "100%" }}>
-
-        <SidebarItem icon={AddIcon} text="Adicionar uma equipe" />
+        <SidebarItem
+          icon={AddIcon}
+          text="Adicionar uma equipe"
+          // hasIcon={true}
+        />
 
         <Divider sx={{ borderColor: "#334155", my: 1 }} />
 
-        <SidebarItem icon={QuestionMarkIcon} text="Ajuda e recursos" />
-
+        <SidebarItem
+          icon={QuestionMarkIcon}
+          text="Ajuda e recursos"
+          // hasIcon={true}
+        />
       </List>
     </Drawer>
   );
