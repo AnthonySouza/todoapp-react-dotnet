@@ -2,6 +2,7 @@ import {
   Box,
   Divider,
   Drawer,
+  Icon,
   List,
   ListItem,
   ListItemButton,
@@ -9,6 +10,7 @@ import {
   ListItemText,
   Toolbar,
   Typography,
+  Button,
 } from "@mui/material";
 
 import AccountCircleIcon from "@mui/icons-material/AccountCircle";
@@ -22,7 +24,11 @@ import BarChartIcon from "@mui/icons-material/BarChart";
 import AddIcon from "@mui/icons-material/Add";
 import QuestionMarkIcon from "@mui/icons-material/QuestionMark";
 
+
+
+
 import { SidebarItem } from "./SidebarItem";
+import { UserSideBarItem } from "./UserSideBarMenu/UserSideBarItem";
 
 const DRAWER_WIDTH = 260;
 
@@ -47,6 +53,9 @@ export function Sidebar() {
 
         <SidebarItem icon={AccountCircleIcon} text="Usuário" />
 
+        <UserSideBarItem userName="Usuário" userPicture="https://avatars.githubusercontent.com/u/109084088?v=4" />
+
+
       </List>
 
       <Divider sx={{ borderColor: "transparent" }} />
@@ -59,7 +68,7 @@ export function Sidebar() {
 
       <List sx={{ flexGrow: 1, overflowY: "auto" }}>
 
-        <SidebarItem icon={SearchIcon} text="Buscar" />
+        <SidebarItem icon={SearchIcon} text="Buscar" showNumber={5} />
         <SidebarItem icon={InboxIcon} text="Entrada" />
         <SidebarItem icon={TodayIcon} text="Hoje" />
         <SidebarItem icon={EventAvailableIcon} text="Em breve" />
@@ -68,11 +77,8 @@ export function Sidebar() {
 
         <Divider sx={{ borderColor: "#334155", my: 1 }} />
 
-        <ListItem disablePadding>
-          <ListItemButton>
-            <ListItemText primary="Meus Projetos" />
-          </ListItemButton>
-        </ListItem>
+        <SidebarItem text="Meus Projetos" showNumber={3} />
+
       </List>
 
       <List sx={{ position: "absolute", bottom: 0, width: "100%" }}>
